@@ -4721,7 +4721,7 @@ __metadata:
     "@vitest/ui": "npm:^3.0.5"
     cross-env: "npm:^7.0.3"
     jsdom: "npm:^26.0.0"
-    lucide: "npm:1.94.0"
+    lucide: "npm:1.95.0"
     react: "npm:^19.1.0"
     react-dom: "npm:^19.1.0"
     rimraf: "npm:^6.0.1"
@@ -4738,10 +4738,10 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"lucide@npm:1.94.0":
-  version: 1.94.0
-  resolution: "lucide@npm:1.94.0"
-  checksum: 10/42534c1d0db83667712ce0c4a6f69804a1672b1a7cd3ba3a5ea3650e8d76d7ee6e0d8b49526df8964832255d0b0950d164a748f195eea1bc0ceb15200b66f8de
+"lucide@npm:1.95.0":
+  version: 1.95.0
+  resolution: "lucide@npm:1.95.0"
+  checksum: 10/51380220d3c0592a7ba896c5ec1b36d668ef6180017849ec5f2110f27d725b081c4a02ec5b6a72c9eb90e110e2f5a0ea8daf62ec69a76a77ba140abeffe74651
   languageName: node
   linkType: hard
 
